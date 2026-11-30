@@ -57,7 +57,7 @@
     "icon_linecaps": "round",
     "superscript_decimals": false,
     "product_save_type": "dollar",
-    "vendor_enable": true,
+    "vendor_enable": false,
     "swatch_size": 34,
     "quick_shop_enable": false,
     "quick_add_enable": false,
