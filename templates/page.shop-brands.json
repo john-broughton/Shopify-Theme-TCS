@@ -1,19 +1,18 @@
 /*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
       "type": "main-page",
       "disabled": true,
-      "settings": {
-      }
+      "settings": {}
     },
     "slideshow_WfCVhX": {
       "type": "slideshow",
@@ -22,7 +21,7 @@
           "type": "hero",
           "settings": {
             "top_subheading": "",
-            "title": "<p>SHOP BY BRAND<\/p>",
+            "title": "<p>SHOP BY BRAND</p>",
             "title_size": 55,
             "subheading": "",
             "link": "",
@@ -31,7 +30,7 @@
             "link_text_2": "",
             "color_accent": "#ffffff",
             "text_align": "vertical-center horizontal-center",
-            "image": "shopify:\/\/shop_images\/outside_day_time_16x9_a556885d-1eb7-4f0b-a194-0ad06b53d050.jpg",
+            "image": "shopify://shop_images/outside_day_time_16x9_a556885d-1eb7-4f0b-a194-0ad06b53d050.jpg",
             "overlay_opacity": 0
           }
         }
@@ -56,7 +55,7 @@
           "settings": {
             "heading": "Shop All Products",
             "text": "",
-            "link": "shopify:\/\/collections\/newsletter-products",
+            "link": "shopify://collections/newsletter-products",
             "label": "Click Here!",
             "color_scheme": "2"
           }
@@ -64,31 +63,21 @@
         "simple_bEEN4x": {
           "type": "simple",
           "settings": {
-            "link": "shopify:\/\/collections\/costa-nova",
+            "link": "shopify://collections/costa-nova",
             "text": "Costa Nova",
-            "image": "shopify:\/\/shop_images\/block1_2359.jpg",
-            "width": "33",
-            "height": 400
-          }
-        },
-        "simple_WpEUnW": {
-          "type": "simple",
-          "settings": {
-            "link": "shopify:\/\/collections\/nora-flemming",
-            "text": "Nora Flemming",
-            "image": "shopify:\/\/shop_images\/summerheader_2560x_85954799-b2a6-4488-957f-d81f1aca59a0.webp",
-            "width": "33",
-            "height": 420
+            "image": "shopify://shop_images/block1_2359.jpg",
+            "width": "50",
+            "height": 500
           }
         },
         "simple_yYG4JK": {
           "type": "simple",
           "settings": {
-            "link": "shopify:\/\/collections\/vietri",
+            "link": "shopify://collections/vietri",
             "text": "Vietri",
-            "image": "shopify:\/\/shop_images\/SUMMER-24-GG-BANNER.webp",
-            "width": "33",
-            "height": 420
+            "image": "shopify://shop_images/SUMMER-24-GG-BANNER.webp",
+            "width": "50",
+            "height": 500
           }
         },
         "banner_3hYmnx": {
@@ -96,7 +85,7 @@
           "settings": {
             "heading": "Shop Gift Cards!",
             "text": "",
-            "link": "shopify:\/\/products\/egift-card",
+            "link": "shopify://products/egift-card",
             "label": "Click Here!",
             "color_scheme": "2"
           }
@@ -105,7 +94,6 @@
       "block_order": [
         "banner_Xpn8LA",
         "simple_bEEN4x",
-        "simple_WpEUnW",
         "simple_yYG4JK",
         "banner_3hYmnx"
       ],
