@@ -186,14 +186,14 @@
           "type": "collection",
           "settings": {
             "collection": "hestan-cookware",
-            "title": ""
+            "title": "Cookware"
           }
         },
         "collection_KQPzXn": {
           "type": "collection",
           "settings": {
             "collection": "hestan-provisions",
-            "title": ""
+            "title": "Bakeware"
           }
         }
       },
