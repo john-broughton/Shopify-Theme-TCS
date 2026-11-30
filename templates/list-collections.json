@@ -21,64 +21,52 @@
         "dept_2": {
           "type": "collection",
           "settings": {
-            "collection": "cooking-gadgets"
+            "collection": "bakeware-baking"
           }
         },
         "dept_3": {
           "type": "collection",
           "settings": {
-            "collection": "knives"
+            "collection": "kitchen-tools"
           }
         },
         "dept_4": {
           "type": "collection",
           "settings": {
-            "collection": "counter-appliances"
+            "collection": "small-kitchen-appliances"
           }
         },
         "dept_5": {
           "type": "collection",
           "settings": {
-            "collection": "serveware"
+            "collection": "dining-entertaining"
           }
         },
         "dept_6": {
           "type": "collection",
           "settings": {
-            "collection": "barware"
+            "collection": "bar-drinkware"
           }
         },
         "dept_7": {
           "type": "collection",
           "settings": {
-            "collection": "glassware"
+            "collection": "food-pantry"
           }
         },
         "dept_8": {
           "type": "collection",
           "settings": {
-            "collection": "food"
+            "collection": "home-cleaning"
           }
         },
         "dept_9": {
           "type": "collection",
           "settings": {
-            "collection": "storage"
+            "collection": "gifts"
           }
         },
         "dept_10": {
-          "type": "collection",
-          "settings": {
-            "collection": "cleaning-products"
-          }
-        },
-        "dept_11": {
-          "type": "collection",
-          "settings": {
-            "collection": "game-day"
-          }
-        },
-        "dept_12": {
           "type": "collection",
           "settings": {
             "collection": "sale"
@@ -95,9 +83,7 @@
         "dept_7",
         "dept_8",
         "dept_9",
-        "dept_10",
-        "dept_11",
-        "dept_12"
+        "dept_10"
       ],
       "custom_css": [
         "* {border-radius: 0 !important;}",
