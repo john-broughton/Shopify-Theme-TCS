@@ -133,8 +133,8 @@
           "settings": {
             "link": "shopify://collections/home-cleaning",
             "text": "Home & Cleaning",
-            "width": "50",
-            "height": 500
+            "width": "33",
+            "height": 420
           }
         },
         "simple_dept8": {
@@ -142,8 +142,8 @@
           "settings": {
             "link": "shopify://collections/gifts",
             "text": "Gifts",
-            "width": "50",
-            "height": 500
+            "width": "33",
+            "height": 420
           }
         },
         "banner_3hYmnx": {
@@ -155,10 +155,20 @@
             "label": "Click Here!",
             "color_scheme": "2"
           }
+        },
+        "simple_cookware": {
+          "type": "simple",
+          "settings": {
+            "link": "shopify://collections/cookware",
+            "text": "Cookware",
+            "width": "33",
+            "height": 420
+          }
         }
       },
       "block_order": [
         "banner_Xpn8LA",
+        "simple_cookware",
         "simple_dept1",
         "simple_dept2",
         "simple_dept3",
