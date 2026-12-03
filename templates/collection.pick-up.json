@@ -1,12 +1,12 @@
 /*
-* ------------------------------------------------------------
-* IMPORTANT: The contents of this file are auto-generated.
-*
-* This file may be updated by the Shopify admin theme editor
-* or related systems. Please exercise caution as any changes
-* made to this file may be overwritten.
-* ------------------------------------------------------------
-*/
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "rich_text_YGMaJc": {
@@ -46,13 +46,11 @@
         "collection_description": {
           "type": "collection_description",
           "disabled": true,
-          "settings": {
-          }
+          "settings": {}
         },
         "subcollections_ENfDXE": {
           "type": "subcollections",
-          "settings": {
-          }
+          "settings": {}
         },
         "product_grid": {
           "type": "product_grid",
@@ -66,11 +64,9 @@
         "subcollections_ENfDXE",
         "product_grid"
       ],
-      "custom_css": [
-
-      ],
+      "custom_css": [],
       "settings": {
-        "enable_sidebar": true,
+        "enable_sidebar": false,
         "collapse_filters": true,
         "enable_color_swatches": true,
         "enable_sort": true
@@ -79,8 +75,7 @@
     "recently-viewed": {
       "type": "recently-viewed",
       "disabled": true,
-      "settings": {
-      }
+      "settings": {}
     }
   },
   "order": [
