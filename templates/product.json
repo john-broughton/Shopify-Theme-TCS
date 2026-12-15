@@ -47,6 +47,12 @@
             "color_swatches": true
           }
         },
+        "custom_QhYVpH": {
+          "type": "custom",
+          "settings": {
+            "code": "{%- assign insert_today = 'now' | date: '%Y%m%d' | plus: 0 -%}{%- if product.handle == 'egift-card' and insert_today <= 20261224 -%}<div class=\"holiday-insert\" style=\"margin:4px 0 18px;padding:12px 14px;border:1px solid #e3ddd2;border-radius:6px;background:#fbf8f3;\"><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer;margin:0;\"><input type=\"checkbox\" form=\"product-form-{{ section.id }}\" name=\"properties[Holiday insert]\" value=\"Yes - print yours: https://cdn.shopify.com/s/files/1/0618/6660/6817/files/Cooks-Station-Holiday-Gift-Card-Insert.pdf\" style=\"margin-top:4px;\" onchange=\"this.closest('.holiday-insert').querySelector('.holiday-insert__link').hidden=!this.checked\"><span><strong>Add a free printable holiday insert</strong><br><span style=\"font-size:0.9em;\">A festive card to print and tuck in with your eGift card. Available through 12/24.</span></span></label><p class=\"holiday-insert__link\" hidden style=\"margin:8px 0 0 24px;font-size:0.9em;\"><a href=\"https://cdn.shopify.com/s/files/1/0618/6660/6817/files/Cooks-Station-Holiday-Gift-Card-Insert.pdf\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;\">Download your printable insert (PDF)</a>. The link will also be in your order confirmation.</p></div>{%- endif -%}"
+          }
+        },
         "price": {
           "type": "price",
           "settings": {}
@@ -77,6 +83,7 @@
         "text_DCCxqp",
         "e95297a4-dee3-4cf3-aa48-117e1dc226d7",
         "variant_picker_PHeixP",
+        "custom_QhYVpH",
         "price",
         "quantity_selector_KcWnct",
         "buy_buttons",
