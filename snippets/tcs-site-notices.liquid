@@ -13,6 +13,8 @@
   .tcs-notice-bar b{font-family:var(--typeHeaderPrimary),sans-serif;font-weight:700;letter-spacing:.04em}
   .tcs-notice-bar a{color:#fff;text-decoration:underline;margin-left:8px;white-space:nowrap}
   .tcs-notice-bar .tcs-sep{opacity:.6;margin:0 10px}
+  /* The theme paints a shadow upward from the page content (fills behind the header); it covered the lower half of this bar. */
+  #tcs-notice-bar:not([hidden]) ~ #PageContainer .main-content{box-shadow:none}
   @media (max-width:749px){.tcs-notice-bar{font-size:13px;padding:8px 12px}.tcs-notice-bar .tcs-sep{display:block;height:4px;overflow:hidden;opacity:0}}
 </style>
 <script>
@@ -49,7 +51,18 @@
   }
   function hm(ms) { return fTime.format(ms).replace(':00', '').replace(/\s/g, '').toLowerCase(); }
   function range(n) { var a = hm(n.start), b = hm(n.end); if (a.slice(-2) === b.slice(-2)) a = a.slice(0, -2); return a + '–' + b; }
-  function line(n) { return '<b>' + esc(fDay.format(n.start)) + ', ' + range(n) + '</b> · ' + esc(n.headline) + '.' + (n.open ? ' ' + esc(n.open) + '.' : ''); }
+  function mins(ms) { var p = {}; fParts.formatToParts(ms).forEach(function (x) { p[x.type] = x.value; }); return (+p.hour % 24) * 60 + +p.minute; }
+  // One day: "Tue, Dec 15, 3–8pm". Several days: "Sun, Jan 3 – Mon, Jan 4".
+  // Times are dropped when the notice starts at 12am and runs to closing (8pm, Sundays 5pm) or midnight.
+  function when(n) {
+    var last = mins(n.end) === 0 ? n.end - 1 : n.end, d1 = fDay.format(n.start), d2 = fDay.format(last);
+    var close = d2.slice(0, 3) === 'Sun' ? 17 * 60 : 20 * 60;
+    var allDay = mins(n.start) === 0 && mins(last) >= close;
+    if (d1 === d2) return allDay ? d1 : d1 + ', ' + range(n);
+    return allDay ? d1 + ' – ' + d2 : d1 + ', ' + hm(n.start) + ' – ' + d2 + ', ' + hm(n.end);
+  }
+  function tidy(s) { return String(s == null ? '' : s).trim().replace(/\.+$/, ''); }
+  function line(n) { var h = tidy(n.headline), o = tidy(n.open); return '<b>' + esc(when(n)) + '</b> · ' + esc(h) + (/[!?]$/.test(h) ? '' : '.') + (o ? ' ' + esc(o) + (/[!?]$/.test(o) ? '' : '.') : ''); }
 
   function render(list) {
     var bar = document.getElementById('tcs-notice-bar'); if (!bar) return;
