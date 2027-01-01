@@ -151,6 +151,16 @@
             "author_info": ""
           }
         },
+        "testimonial_LauraFernandez": {
+          "type": "testimonial",
+          "settings": {
+            "icon": "none",
+            "testimonial": "<h2>Laura Fernandez</h2><p>Laura Fernandez has lived in the Greenville area since 97 when she moved here to attend Furman University. Laura has always been interested in food, both from the farming and culinary side. It is her mission to not only help people grow their own food, but to also utilize it. She wants to connect people to their food and help them return to seasonal, local eating. Laura has extensive restaurant experience and has been growing food for as long as she can remember. Her first gardening experience came when she was about 12 and asked her grandfather to get her started. Food, farming and community are of the greatest importance to Laura, and she hopes to inspire others to find their own connection to the earth and its value.</p>",
+            "image": "shopify://shop_images/IMG_9328_be500420-351e-4261-b1b6-e6545d24a823.jpg",
+            "author": "",
+            "author_info": ""
+          }
+        },
         "testimonial_qQHbeF": {
           "type": "testimonial",
           "settings": {
@@ -165,7 +175,7 @@
           "type": "testimonial",
           "settings": {
             "icon": "none",
-            "testimonial": "<h2>Kendall Baez</h2><p>Known as “the muscle” of Pride & Joy Provisions – a local private dining company she co-founded with her husband – Kendall has been in and out of professional kitchens since 2008.  Originally thinking she would graduate, go to law school, and eventually change the world through government policy, Kendall fell in love with the growing farm to table movement in Athens, GA, and saw the power of community building through beautiful food.  Kendall graduated college during the recession of 2008 and kept working a second shift in restaurants in the front-of-house in order to pay her rent.  After three years of baking at night and giving treats the next morning to her co-workers at the UGA library, her good friend Sarah opened an intimate (only 21 seats!), gourmet vegan restaurant and asked Kendall to man it with her.  In spite of not having any professional cooking experience nor being a vegan, Kendall played restaurant with Sarah for just over a year and helped her build quite a following.  After that Kendall moved to Atlanta to pursue her baking aspirations full-time at places like West Egg Cafe, Empire State South, Little Tart Bakeshop, Aria, and Aix in Atlanta, learning a broad repertoire of classic French technique mixed with the lore of Southern cake making.  Upon moving to Greenville with her husband and two small children, Kendall worked under Greg McPhee as pastry chef at the Anchorage and her husband, Carlos Baez, at Mr. Crisp, and did a stint working under Julian Loue at Rise to help develop recipes and their Thanksgiving pie program.  Lately, Kendall is primarily a mom of two active young boys who enjoys hiking whenever possible, reading, and baking gluten-free treats at home.</p>",
+            "testimonial": "<h2>Kendall Baez</h2><p>Known as “the muscle” of Pride & Joy Provisions – a local private dining company she co-founded with her husband – Kendall has been in and out of professional kitchens since 2008. &nbsp;Originally thinking she would graduate, go to law school, and eventually change the world through government policy, Kendall fell in love with the growing farm to table movement in Athens, GA, and saw the power of community building through beautiful food.&nbsp;&nbsp;Kendall graduated college during the recession of 2008 and kept working a second shift in restaurants in the front-of-house in order to pay her rent. &nbsp;After three years of baking at night and giving treats the next morning to her co-workers at the UGA library, her good friend Sarah opened an intimate (only 21 seats!), gourmet vegan restaurant and asked Kendall to man it with her. &nbsp;In spite of not having any professional cooking experience nor being a vegan, Kendall played restaurant with Sarah for just over a year and helped her build quite a following. &nbsp;After that Kendall moved to Atlanta to pursue her baking aspirations full-time at places like West Egg Cafe, Empire State South, Little Tart Bakeshop, Aria, and Aix in Atlanta, learning a broad repertoire of classic French technique mixed with the lore of Southern cake making. &nbsp;Upon moving to Greenville with her husband and two small children, Kendall worked under Greg McPhee as pastry chef at the Anchorage and her husband, Carlos Baez, at Mr. Crisp, and did a stint working under Julian Loue at Rise to help develop recipes and their Thanksgiving pie program. &nbsp;Lately, Kendall is primarily a mom of two active young boys who enjoys hiking whenever possible, reading, and baking gluten-free treats at home.</p>",
             "image": "shopify://shop_images/IMG_7583.jpg",
             "author": "",
             "author_info": ""
@@ -173,20 +183,11 @@
         },
         "testimonial_giTACh": {
           "type": "testimonial",
+          "disabled": true,
           "settings": {
             "icon": "none",
             "testimonial": "<h2><strong>Carlos Baez</strong></h2><p>Chef Carlos Baez is the founder of Pride & Joy Provisions, creating private dinners, pop-ups, and cooking classes centered around memorable culinary experiences. After more than 20 years in professional kitchens, including leadership roles at The Anchorage and as Executive Chef of Mr. Crisp, his cooking has evolved into a style he describes as bold, vibrant, with calculated restraint. Guided by seasonal ingredients and global influences, he believes food should create lasting memories.<br/><br/></p>",
             "image": "shopify://shop_images/Chef_Carlos_Baez.png",
-            "author": "",
-            "author_info": ""
-          }
-        },
-        "testimonial_LauraFernandez": {
-          "type": "testimonial",
-          "settings": {
-            "icon": "none",
-            "testimonial": "<h2>Laura Fernandez</h2><p>Laura Fernandez has lived in the Greenville area since 97 when she moved here to attend Furman University. Laura has always been interested in food, both from the farming and culinary side. It is her mission to not only help people grow their own food, but to also utilize it. She wants to connect people to their food and help them return to seasonal, local eating. Laura has extensive restaurant experience and has been growing food for as long as she can remember. Her first gardening experience came when she was about 12 and asked her grandfather to get her started. Food, farming and community are of the greatest importance to Laura, and she hopes to inspire others to find their own connection to the earth and its value.</p>",
-            "image": "shopify://shop_images/IMG_9328_be500420-351e-4261-b1b6-e6545d24a823.jpg",
             "author": "",
             "author_info": ""
           }
@@ -196,10 +197,10 @@
         "testimonial_XbpAmU",
         "testimonial_4MMJnU",
         "testimonial_JbH7Ye",
+        "testimonial_LauraFernandez",
         "testimonial_qQHbeF",
         "testimonial_JRnWLV",
-        "testimonial_giTACh",
-        "testimonial_LauraFernandez"
+        "testimonial_giTACh"
       ],
       "settings": {
         "title": "Meet Our Chefs!",
